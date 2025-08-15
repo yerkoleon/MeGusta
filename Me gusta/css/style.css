@@ -1,0 +1,60 @@
+body{
+    margin: 0px;
+}
+nav{
+    display: flex;
+    height: 100px;
+    background-color: rgb(61, 61, 61);
+    color: white;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+    position: relative;
+    right: 310px;
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.usuario{
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#avatar{
+    height: 300px;
+    width: 300px;
+}
+.feed{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.publicacion{
+    display: flex;
+    border: 2px solid;
+    padding: 20px;
+    width: 1200px;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+h3{
+    font-size: 25px;
+}
+.botonlike{
+    background-color: #fcd800;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 25px;
+}
